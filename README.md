@@ -152,13 +152,6 @@ Check my repositories for source code, implementation details, and ongoing work.
 
 </div>
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JulianCorredorRomero&theme=tokyo-night&hide_border=true&area=true)](https://github.com/JulianCorredorRomero)
-
-</div>
 
 ---
 
